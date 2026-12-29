@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'id.fitri.navitempo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "id.fitri.navitempo"
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName "1.3-v3"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+}
